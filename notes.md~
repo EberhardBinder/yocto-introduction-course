@@ -1,0 +1,8 @@
+tooltain used: Bootlin aarch64-linux-gcc
+
+build command: make all
+
+runtimeloader choice: LD_LIBRARY_PATH
+
+export LD_LIBRARY_PATH=.
+

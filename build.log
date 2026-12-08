@@ -1,0 +1,12 @@
+CROSS_COMPILE=aarch64-linux-
+aarch64-linux-gcc.br_real (toolchains.bootlin.com 2026.08-1) 15.3.0
+Copyright (C) 2025 Free Software Foundation, Inc.
+Dies ist freie Software; die Kopierbedingungen stehen in den Quellen. Es
+gibt KEINE Garantie; auch nicht für MARKTGÄNGIGKEIT oder FÜR SPEZIELLE ZWECKE.
+
+rm -f hello libmessage.so main.o message.o
+aarch64-linux-gcc  -O2 -g -Wall -Wextra -Wpedantic -c -o main.o main.c
+aarch64-linux-gcc  -O2 -g -Wall -Wextra -Wpedantic -fPIC -c -o message.o message.c
+aarch64-linux-gcc  -shared -Wl,-soname,libmessage.so -o libmessage.so message.o 
+aarch64-linux-gcc  -o hello main.o -L. -lmessage -Wl,-rpath,'$ORIGIN' 
+Build exit status: 0

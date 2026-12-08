@@ -1,0 +1,6 @@
+ 0x0000000000000001 (NEEDED)             Shared library: [libmessage.so]
+ 0x0000000000000001 (NEEDED)             Shared library: [libc.so.6]
+    48: 0000000000000000     0 FILE    LOCAL  DEFAULT  ABS main.c
+    92: 0000000000000680    24 FUNC    GLOBAL DEFAULT   12 main
+     6: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message
+    82: 0000000000000000     0 FUNC    GLOBAL DEFAULT  UND print_message

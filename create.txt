@@ -1,0 +1,23 @@
+
+make clean
+
+make all
+
+file hello 
+
+file libmessage.so 
+
+aarch64-linux-readelf -d hello | grep NEEDED
+
+aarch64-linux-readelf -s hello | grep main
+
+aarch64-linux-readelf -s hello | grep message
+
+aarch64-linux-readelf -d libmessage.so | grep NEEDED
+
+aarch64-linux-readelf -s libmessage.so | grep message
+
+aarch64-linux-readelf -d hello | grep runpath
+
+
+
