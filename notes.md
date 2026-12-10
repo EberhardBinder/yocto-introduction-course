@@ -42,3 +42,5 @@ the path to libmessage.so is given in LD_LIBRARY_PATH
 
 I prefer using LD_LIBRARY_PATH as this can be changed without touching the
 executable
+
+position independent obbject code is generated with -fPIC
